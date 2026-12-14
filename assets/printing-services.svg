@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="title">
+  <title id="title">Office printer producing printed documents</title>
+  <defs>
+    <linearGradient id="room" x2="0" y2="1"><stop stop-color="#e5edf0"/><stop offset="1" stop-color="#c9d6d9"/></linearGradient>
+    <linearGradient id="machine" x2="0" y2="1"><stop stop-color="#fbfcfa"/><stop offset="1" stop-color="#cbd4d4"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#263b4a" flood-opacity=".2"/></filter>
+  </defs>
+  <path fill="url(#room)" d="M0 0h960v500H0z"/>
+  <path fill="#b9a58f" d="M0 390h960v110H0z"/>
+  <path d="M0 408h960" stroke="#d3c6b6" stroke-width="8"/>
+  <rect x="82" y="58" width="246" height="179" rx="8" fill="#c5d8de"/>
+  <rect x="96" y="72" width="218" height="151" fill="#eaf3f3"/>
+  <path d="M205 72v151M96 148h218" stroke="#b2c9cf" stroke-width="5"/>
+  <g filter="url(#shadow)">
+    <path d="M212 167h510q36 0 36 36v146H176V203q0-36 36-36Z" fill="url(#machine)" stroke="#aab8bb" stroke-width="5"/>
+    <path d="M177 240h580v110H177z" fill="#e9eeee"/>
+    <path d="M202 280h531v68H202z" fill="#253a4a"/>
+    <rect x="634" y="187" width="86" height="36" rx="6" fill="#29485d"/>
+    <rect x="651" y="196" width="52" height="17" rx="3" fill="#71c0af"/>
+    <path d="M258 270v16m13-16v16m13-16v16m13-16v16" stroke="#9db0b4" stroke-width="5" stroke-linecap="round"/>
+    <path d="M263 321h410" stroke="#bcc8ca" stroke-width="5" stroke-linecap="round"/>
+    <path d="M281 167V92h343v75" fill="#fff" stroke="#bcc8ca" stroke-width="5"/>
+    <path d="M311 120h143m-143 17h202m-202 17h160" stroke="#b8c5c6" stroke-width="6" stroke-linecap="round"/>
+    <path d="M245 349h440l37 28H210z" fill="#f8faf8" stroke="#aab8bb" stroke-width="4"/>
+  </g>
+  <path d="M113 467h734" stroke="#8b7967" stroke-width="8" stroke-linecap="round"/>
+</svg>

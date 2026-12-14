@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="title">
+  <title id="title">Desktop monitor displaying a website layout</title>
+  <defs>
+    <linearGradient id="back" x2="1" y2="1"><stop stop-color="#dceaf2"/><stop offset="1" stop-color="#f5f3ed"/></linearGradient>
+    <linearGradient id="display" x2="1" y2="1"><stop stop-color="#0b315d"/><stop offset="1" stop-color="#176eb5"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="13" flood-color="#172e43" flood-opacity=".22"/></filter>
+  </defs>
+  <path fill="url(#back)" d="M0 0h960v500H0z"/>
+  <circle cx="805" cy="76" r="128" fill="#c4dbe3" opacity=".45"/>
+  <path d="M0 390h960v110H0z" fill="#bba994"/>
+  <path d="M0 405h960" stroke="#d6c9b8" stroke-width="9"/>
+  <g filter="url(#shadow)">
+    <rect x="188" y="54" width="584" height="337" rx="19" fill="#253646"/>
+    <rect x="205" y="71" width="550" height="300" rx="7" fill="url(#display)"/>
+    <circle cx="480" cy="381" r="4" fill="#91a5b1"/>
+    <rect x="450" y="391" width="60" height="42" fill="#7a8a91"/>
+    <path d="M397 435h166l33 18H364z" fill="#536570"/>
+    <rect x="220" y="86" width="520" height="35" rx="4" fill="#f9faf9"/>
+    <circle cx="242" cy="103" r="7" fill="#2c73ae"/>
+    <path d="M268 103h108m24 0h46m24 0h46m24 0h86" stroke="#a4b4bf" stroke-width="5" stroke-linecap="round"/>
+    <rect x="242" y="143" width="476" height="114" rx="4" fill="#eef5f7"/>
+    <path d="M242 143h476v114H242z" fill="#e5eff2"/>
+    <path d="M271 172h190" stroke="#1b4568" stroke-width="12" stroke-linecap="round"/>
+    <path d="M271 198h150m-150 19h123" stroke="#7d99a7" stroke-width="6" stroke-linecap="round"/>
+    <rect x="572" y="164" width="115" height="73" rx="3" fill="#b5d3df"/>
+    <path d="M242 276h142v72H242zM395 276h142v72H395zM548 276h170v72H548z" fill="#f8faf9"/>
+    <path d="M258 292h110m-110 14h82m-82 14h96M411 292h110m-110 14h82m-82 14h96M564 292h137m-137 14h105m-105 14h120" stroke="#8ba5b3" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M102 458h756" stroke="#8e7c68" stroke-width="8" stroke-linecap="round"/>
+  <path d="M105 456v-71m750 71v-71" stroke="#776657" stroke-width="10"/>
+</svg>
